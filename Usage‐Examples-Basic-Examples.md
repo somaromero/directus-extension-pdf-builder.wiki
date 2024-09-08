@@ -1,1 +1,0 @@
-This section showcases simple, step-by-step examples to help you get started with the PDF Builder for Directus. These basic examples will demonstrate how to configure and use the extension in its simplest form, covering core functionality such as generating PDFs.
