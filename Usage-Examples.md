@@ -3,3 +3,5 @@ The PDF Builder for Directus offers flexible ways to generate customized PDFs us
 Each example will cover a specific use case, illustrating how to set up the JSON templates, integrate external or internal fonts, and utilize dynamic placeholders (e.g., {{read_users.first_name}}) to inject real-time data into your PDFs.
 
 By following these examples, you'll quickly understand how to unlock the full potential of the PDF Builder in your Directus flows.
+
+# Basic Examples
