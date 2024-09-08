@@ -5,3 +5,19 @@ Each example will cover a specific use case, illustrating how to set up the JSON
 By following these examples, you'll quickly understand how to unlock the full potential of the PDF Builder in your Directus flows.
 
 # Basic Examples
+## Simple Text Document
+## Text Styling
+## Multicolumn Layout
+## Tables
+## Image Embedding
+## Headers and Footers
+## Lists (Ordered and Unordered)
+## Interactive Elements (Links)
+## Watermarks
+## QR code
+
+# Advanced Examples
+## Custom Fonts
+## Images
+## Background
+## Dynamic Content
