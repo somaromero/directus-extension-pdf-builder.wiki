@@ -5,10 +5,10 @@ Each example will cover a specific use case, illustrating how to set up the JSON
 By following these examples, you'll quickly understand how to unlock the full potential of the PDF Builder in your Directus flows.
 
 # Basic Examples
-## Simple Text Document
+## Simple Text
 This example demonstrates how to generate a basic PDF containing simple text. It includes adding a title and body text with no formatting or layout customization. This is the most fundamental use case of pdfMake, perfect for understanding the basics of PDF creation.
 
-### Requirements:
+![image](https://github.com/user-attachments/assets/059f473f-a877-46f1-a3ae-fb07624b2d6f)
 
 
 ## Text Styling
