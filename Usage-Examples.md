@@ -8,6 +8,9 @@ By following these examples, you'll quickly understand how to unlock the full po
 ## Simple Text Document
 This example demonstrates how to generate a basic PDF containing simple text. It includes adding a title and body text with no formatting or layout customization. This is the most fundamental use case of pdfMake, perfect for understanding the basics of PDF creation.
 
+### Requirements:
+
+
 ## Text Styling
 This example focuses on applying various text styles such as bold, italics, underline, and changing font sizes. You can use these features to emphasize specific parts of your text or adjust the readability of your document.
 
