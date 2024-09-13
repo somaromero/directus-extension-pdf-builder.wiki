@@ -11,7 +11,7 @@ This example demonstrates how to generate a basic PDF containing simple text. It
 For this example we will only need the `Trigger` and `PDF Builder Operation` nodes. The `Trigger` node is executed when the button added in the `demo` collection is pressed.
 ![image](https://github.com/user-attachments/assets/13e9986f-7bad-4c20-b71e-015c257cb23a)
 
-## Use the Operation
+## Use the Operations
 ![image](https://github.com/user-attachments/assets/8438e698-65fb-47fa-8b7c-fdaa57648222)
 
 ## Expected Result
