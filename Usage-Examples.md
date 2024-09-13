@@ -1,7 +1,5 @@
 The PDF Builder for Directus offers flexible ways to generate customized PDFs using dynamic data from your Directus collections. Whether you need to generate reports, certificates, or any other PDF-based document, this extension seamlessly integrates into your workflow. Below, we’ll walk through some practical examples that demonstrate how to configure the operation to suit your needs.
 
-Each example will cover a specific use case, illustrating how to set up the JSON templates, integrate external or internal fonts, and utilize dynamic placeholders (e.g., {{read_users.first_name}}) to inject real-time data into your PDFs.
-
 By following these examples, you'll quickly understand how to unlock the full potential of the PDF Builder in your Directus flows.
 
 # Simple Text
@@ -13,6 +11,7 @@ For this example we will only need the `Trigger` and `PDF Builder Operation` nod
 
 ## Use the Operations
 ![image](https://github.com/user-attachments/assets/8438e698-65fb-47fa-8b7c-fdaa57648222)
+* For the **Permissions**, by default select `From Trigger`. You must have permission to read and write files for the extension to work properly.
 
 ## Expected Result
 ![image](https://github.com/user-attachments/assets/62d2cd24-e0be-406a-a695-8e0a86f2c8bc)
