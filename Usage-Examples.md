@@ -16,7 +16,15 @@ This example demonstrates how to generate a basic PDF containing simple text. It
 ## Expected Result
 ## Summary
 ## Complete Code
-
+`JSON Template`
+```json
+{
+    "content": [
+        "Hello world!",
+        "This is a simple example"
+    ]
+}
+```
 
 # Text Styling
 This example focuses on applying various text styles such as bold, italics, underline, and changing font sizes. You can use these features to emphasize specific parts of your text or adjust the readability of your document.
