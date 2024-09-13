@@ -8,9 +8,11 @@ By following these examples, you'll quickly understand how to unlock the full po
 This example demonstrates how to generate a basic PDF containing simple text. It includes adding a title and body text with no formatting or layout customization. This is the most fundamental use case of pdfMake, perfect for understanding the basics of PDF creation.
 
 ## Flow Structure
-![image](https://github.com/user-attachments/assets/059f473f-a877-46f1-a3ae-fb07624b2d6f)
+![image](https://github.com/user-attachments/assets/13e9986f-7bad-4c20-b71e-015c257cb23a)
 
 ## Use the Operation
+![image](https://github.com/user-attachments/assets/8438e698-65fb-47fa-8b7c-fdaa57648222)
+
 ## Expected Result
 ## Summary
 ## Complete Code
