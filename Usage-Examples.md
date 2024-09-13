@@ -15,6 +15,8 @@ For this example we will only need the `Trigger` and `PDF Builder Operation` nod
 ![image](https://github.com/user-attachments/assets/8438e698-65fb-47fa-8b7c-fdaa57648222)
 
 ## Expected Result
+![image](https://github.com/user-attachments/assets/62d2cd24-e0be-406a-a695-8e0a86f2c8bc)
+
 ## Summary
 ## Complete Code
 `JSON Template`
