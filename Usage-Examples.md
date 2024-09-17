@@ -11,7 +11,7 @@ For this example we will only need the `Trigger` and `PDF Builder Operation` nod
 
 ## Use the Operations
 ![image](https://github.com/user-attachments/assets/8438e698-65fb-47fa-8b7c-fdaa57648222)
-* For the **Permissions**, by default select `From Trigger`. You must have permission to read and write files for the extension to work properly.
+In the Directus Data Studio, open the Flows section in Settings. Create a new flow with a manual trigger. Select the collection(s) to include this button on. Add a new step (operation) by clicking the tick/plus on the card, then choose `PDF Builder Operation` from the list. In the Template field, you can enter the **JSON Template** that you can find in the **Complete Code** section.
 
 ## Expected Result
 ![image](https://github.com/user-attachments/assets/62d2cd24-e0be-406a-a695-8e0a86f2c8bc)
