@@ -17,7 +17,6 @@ In the Directus Data Studio, open the Flows section in Settings. Create a new fl
 ## Expected Result
 ![image](https://github.com/user-attachments/assets/62d2cd24-e0be-406a-a695-8e0a86f2c8bc)
 
-## Summary
 ## Complete Code
 `JSON Template`
 ```json
