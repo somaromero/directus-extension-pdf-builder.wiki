@@ -12,5 +12,6 @@ For this example we will need the `Trigger`, `Script Operation` and `PDF Builder
 ## Use the Operations
 
 ## Expected Result
+![PDF Generated](https://github.com/user-attachments/assets/4dd64f17-b1e9-4fe9-a56d-fa56e247a83e)
 
 ## Complete Code
