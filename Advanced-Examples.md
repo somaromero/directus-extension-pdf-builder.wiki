@@ -19,7 +19,7 @@ In Directus Data Studio, go to the Flows section under Settings. Create a new fl
 `Order Script`
 ```javascript
 module.exports = async function(data) {
-	const orderItems = [
+    const orderItems = [
         { concept: 'Apple', unit_price: 4, qty: 2 },
         { concept: 'Kiwi', unit_price: 8, qty: 5 },
         { concept: 'Orange', unit_price: 3, qty: 10 },
