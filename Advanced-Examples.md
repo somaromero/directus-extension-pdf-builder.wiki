@@ -2,6 +2,10 @@
 This example demonstrates how to create a dynamic table in `pdfMake`, where rows are auto-generated from a data set without manually defining each one. By specifying only the column format and structure, data is organized dynamically, enabling efficient management of tables of any size.
 
 ## Flow Structure
+For this example we will need the `Trigger`, `Script Operation` and `PDF Builder Operation` nodes.
+* The `Trigger` node is executed when the button added in the `demo` collection is pressed.
+* The `Script Operation` node is responsible for setting up the table structure and efficiently generating each row through a for loop, dynamically populating the table with data.
+* The `PDF Builder Operation` node generates the PDF based on the structure defined in the template field and its additional configurations.
 
 ## Use the Operations
 
