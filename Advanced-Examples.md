@@ -10,6 +10,7 @@ For this example we will need the `Trigger`, `Script Operation` and `PDF Builder
 ![Flow](https://github.com/user-attachments/assets/c5692440-0256-42f1-b46f-f6e0c54f9813)
 
 ## Use the Operations
+In Directus Data Studio, go to the Flows section under Settings. Create a new flow with a manual trigger and select the collection(s) where you want to include this button. Next, add a Script operation and insert the Order Script code. Finally, add the PDF Builder Operation and, in the Template field, enter the JSON template found in the Complete Code section.
 
 ## Expected Result
 ![PDF Generated](https://github.com/user-attachments/assets/4dd64f17-b1e9-4fe9-a56d-fa56e247a83e)
