@@ -15,3 +15,66 @@ For this example we will need the `Trigger`, `Script Operation` and `PDF Builder
 ![PDF Generated](https://github.com/user-attachments/assets/4dd64f17-b1e9-4fe9-a56d-fa56e247a83e)
 
 ## Complete Code
+`Order Script`
+```javascript
+module.exports = async function(data) {
+	const orderItems = [
+        { concept: 'Apple', unit_price: 4, qty: 2 },
+        { concept: 'Kiwi', unit_price: 8, qty: 5 },
+        { concept: 'Orange', unit_price: 3, qty: 10 },
+    ];
+    
+    const products = orderItems.map((product) => [product.concept, product.qty, product.unit_price, product.qty * product.unit_price]);
+    
+    const productList = {
+      table: {
+        headerRows: 1,
+        widths: ['*', 'auto', 'auto', 'auto'],
+        body: [
+          [
+          	{ 'text':'Concept', 'style': 'tableHeader' },
+          	{ 'text':'Qty', 'style': 'tableHeader' },
+           	{ 'text':'Unit Price', 'style': 'tableHeader' },
+           	{ 'text':'Total', 'style': 'tableHeader' }
+          ],
+          ...products
+        ],
+      },
+    }
+    
+	return {
+    	productList: productList
+    };
+}
+```
+
+`JSON Template`
+```json
+{
+    "content": [
+        {
+            "text": "Products",
+            "style": "header"
+        },
+        "{{$last.productList}}"
+    ],
+    "styles": {
+        "header": {
+            "fontSize": 18,
+            "bold": true,
+            "margin": [
+                0,
+                0,
+                0,
+                20
+            ]
+        },
+        "tableHeader": {
+            "bold": true,
+            "fontSize": 13,
+            "fillColor": "black",
+            "color": "white"
+        }
+    }
+}
+```
