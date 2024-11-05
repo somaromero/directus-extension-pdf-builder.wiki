@@ -54,8 +54,3 @@ This example shows how to generate and embed a QR code into your PDF. QR codes a
 
 # Styles
 This example focuses on applying different styles across the PDF, using styles allows you to ensure consistency across various sections of the document, making it easier to manage complex layouts and multiple text elements. You can define global styles for headings, body text, or custom sections for a more professional appearance.
-
-## Custom Fonts
-## Images
-## Background
-## Dynamic Content
