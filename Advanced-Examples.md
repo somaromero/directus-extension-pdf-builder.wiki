@@ -7,6 +7,8 @@ For this example we will need the `Trigger`, `Script Operation` and `PDF Builder
 * The `Script Operation` node is responsible for setting up the table structure and efficiently generating each row through a for loop, dynamically populating the table with data.
 * The `PDF Builder Operation` node generates the PDF based on the structure defined in the template field and its additional configurations.
 
+![Flow](https://github.com/user-attachments/assets/c5692440-0256-42f1-b46f-f6e0c54f9813)
+
 ## Use the Operations
 
 ## Expected Result
