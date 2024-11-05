@@ -34,7 +34,7 @@ This example focuses on applying various text styles such as bold, italics, unde
 # Multicolumn Layout
 Learn how to create a multi-column layout where text is arranged in multiple side-by-side columns. This is useful for creating newsletters, reports, or documents where content needs to be displayed in sections.
 
-# Tables `(new)`
+# Tables
 Tables are essential for structuring data in rows and columns. This example demonstrates how to create tables, customize their borders, and format headers and cells for a clean presentation of data like pricing tables or user lists.
 
 # Headers and Footers
